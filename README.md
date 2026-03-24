@@ -205,8 +205,3 @@ This segmentation framework enables:
 ![Correlation Heatmap](results/cluster_plots/multivar_correlation_heatmap.png)
 
 ---
-
-## GitHub Submission Note
-- The repository is prepared for GitHub upload under the normal `100 MB` per-file size limit.
-- The processed dataset and final clustered output are stored as plain editable CSV files with controlled float precision.
-- Running `python main.py` regenerates the processed data, metrics, PCA outputs, and business artifacts if needed.
