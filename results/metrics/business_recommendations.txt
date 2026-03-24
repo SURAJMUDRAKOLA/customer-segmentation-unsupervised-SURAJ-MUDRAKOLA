@@ -1,0 +1,18 @@
+Business Recommendations
+
+Highest revenue segment: Premium Customers
+Premium marketing target: Premium Customers
+Likely churn segment: Dormant / At-Risk Customers
+Retention priority segment: Dormant / At-Risk Customers
+
+Cluster 0 - Dormant / At-Risk Customers
+Recommendation: run win-back campaigns, limited-time cashback offers, and inactivity alerts.
+
+Cluster 1 - Premium Customers
+Recommendation: retain with VIP offers, premium service, and relationship-led upsell campaigns.
+
+Cluster 2 - Mid-Value Occasional Customers
+Recommendation: use targeted bundles, reminder campaigns, and value-led upsell nudges to raise spend.
+
+Cluster 3 - Recently Active Everyday Customers
+Recommendation: use loyalty nudges, basket-building offers, and timely reminders to grow average spend.

@@ -1,0 +1,13 @@
+.venv/
+.venv313/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Local reference material
+Capstone Project Aenexz.pdf
+
+# Optional local notebook/runtime outputs
+*.tmp

@@ -1,0 +1,5 @@
+Cluster,Recency,TenureDays,Frequency,Monetary,AvgTransactionValue,AvgAccountBalance,Age,Spend_to_Balance_Ratio,Activity_Score,PreferredTransactionHour,WeekendTransactionRatio,Gender_F,Gender_M,Gender_UNKNOWN,Cluster Size,Cluster Share (%),Business Label
+0,68.79,69.42,1.0,505.89,487.8,33308.25,30.28,0.08,0.11,15.21,0.31,0.0,1.0,0.0,267159,31.86,Dormant / At-Risk Customers
+1,52.79,58.98,1.0,2833.13,2250.04,59279.82,33.47,0.15,1.11,15.85,0.36,0.35,0.65,0.0,161262,19.23,Premium Customers
+2,58.02,61.08,1.0,617.09,539.37,38944.49,29.48,0.07,0.23,15.54,0.3,1.0,0.0,0.0,192473,22.96,Mid-Value Occasional Customers
+3,42.55,45.33,1.0,462.81,405.28,32622.28,30.05,0.07,0.3,15.5,0.27,0.02,0.98,0.0,217568,25.95,Recently Active Everyday Customers

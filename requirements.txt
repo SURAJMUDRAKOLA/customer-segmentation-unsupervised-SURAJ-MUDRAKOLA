@@ -1,0 +1,12 @@
+# Supported Python version: 3.13.x
+# Python 3.14 is not supported by this pinned environment because pandas wheel
+# installation is not available in this setup and falls back to a source build.
+numpy==2.3.2
+pandas==2.3.2
+matplotlib==3.10.6
+seaborn==0.13.2
+scikit-learn==1.7.1
+nbformat==5.10.4
+nbconvert==7.17.0
+jupyterlab==4.4.7
+python-pptx==1.0.2

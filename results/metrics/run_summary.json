@@ -1,0 +1,9 @@
+{
+  "optimal_k": 4,
+  "best_metric_algorithm": "Hierarchical",
+  "deployment_algorithm": "KMeans",
+  "kmeans_silhouette": 0.1778,
+  "gmm_silhouette": 0.1655,
+  "hierarchical_silhouette": 0.178,
+  "dbscan_silhouette": 0.0335
+}
